@@ -1,3 +1,12 @@
+feature: music player
+	create  playlist from selection
+	named playlist
+	start playlist
+	add/edit playlist
+	quit when ftl closes vs keep playing
+	playing playlist found by ftl
+
+
 issue: external viewer not working?
 	markdown previewer not working, maybe other formats too
 
